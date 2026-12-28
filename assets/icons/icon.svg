@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#4fb2ea"/><stop offset=".55" stop-color="#8fd3f4"/><stop offset="1" stop-color="#d9f0ff"/>
+      </linearGradient>
+      <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8ed35a"/><stop offset="1" stop-color="#4c9a34"/>
+      </linearGradient>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#fffbe0"/><stop offset="1" stop-color="#ffe98a" stop-opacity="0"/>
+      </radialGradient>
+      <clipPath id="clip"><rect x="0" y="0" width="512" height="512" rx="112"/></clipPath>
+    </defs>
+    <g clip-path="url(#clip)">
+      <rect width="512" height="512" fill="url(#sky)"/>
+      <circle cx="392" cy="118" r="150" fill="url(#sun)"/>
+      <circle cx="392" cy="116" r="40" fill="#fffce8" opacity=".92"/>
+      <path d="M-20 372Q120 300 260 372T540 368V512H-20Z" fill="#a8d98a" opacity=".9"/>
+      <path d="M-20 404Q150 330 320 404T540 400V512H-20Z" fill="url(#grass)"/>
+      <g transform="translate(106 167) scale(1.5)"><defs>
+      <radialGradient id="llw129" cx="0.33" cy="0.24" r="0.85" fx="0.33" fy="0.24">
+      <stop offset="0" stop-color="#c98a4f"/><stop offset=".55" stop-color="#9e6431"/><stop offset="1" stop-color="#7a4519"/></radialGradient>
+      <radialGradient id="llw130" cx="0.33" cy="0.24" r="0.85" fx="0.33" fy="0.24">
+      <stop offset="0" stop-color="#f5d9b0"/><stop offset=".55" stop-color="#e6c08f"/><stop offset="1" stop-color="#d9ab74"/></radialGradient>
+      <linearGradient id="llw131" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f8fdc"/><stop offset="1" stop-color="#2c5fa8"/></linearGradient>
+      <radialGradient id="llw132" cx="0.33" cy="0.24" r="0.6" fx="0.33" fy="0.24">
+      <stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#fff"/></radialGradient>
+    </defs>
+    <g stroke="#5c3512" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="100" cy="196" rx="56" ry="12" fill="#3d2a12" opacity=".26" stroke="none"/>
+      <path d="M62 136c-12 6-24 2-30-8" fill="none" stroke="#8a5426" stroke-width="20" stroke-linecap="round"/><circle cx="32" cy="124" r="13" fill="#a9682f"/><path d="M142 128c18-6 26-24 22-42" fill="none" stroke="#8a5426" stroke-width="20" stroke-linecap="round"/><circle cx="164" cy="82" r="14" fill="#a9682f"/>
+      <ellipse cx="100" cy="150" rx="52" ry="46" fill="url(#llw129)"/>
+      <path d="M62 132q38 16 76 0l8 55q-46 12-92 0z" fill="url(#llw131)"/>
+      <path d="M76 130l6 34M124 130l-6 34" stroke="#2c5fa8" stroke-width="10"/>
+      <circle cx="82" cy="136" r="6" fill="#ffd23f"/>
+      <circle cx="118" cy="136" r="6" fill="#ffd23f"/>
+      <ellipse cx="100" cy="160" rx="26" ry="22" fill="url(#llw130)" stroke="none" opacity=".9"/>
+      <circle cx="100" cy="88" r="44" fill="url(#llw129)"/>
+      <circle cx="62" cy="52" r="18" fill="url(#llw129)"/><circle cx="138" cy="52" r="18" fill="url(#llw129)"/>
+      <circle cx="62" cy="52" r="9" fill="#ff9fb0" stroke="none"/><circle cx="138" cy="52" r="9" fill="#ff9fb0" stroke="none"/>
+      <ellipse cx="100" cy="99" rx="24" ry="18" fill="url(#llw130)" stroke="none"/>
+      <g stroke="none">
+        <ellipse cx="84" cy="82" rx="7.5" ry="8.6" fill="#2a1a10"/><circle cx="86.5" cy="79" r="3" fill="#fff"/>
+        <ellipse cx="116" cy="82" rx="7.5" ry="8.6" fill="#2a1a10"/><circle cx="118.5" cy="79" r="3" fill="#fff"/>
+        <ellipse cx="70" cy="98" rx="9" ry="5.5" fill="#ff7a95" opacity=".38"/><ellipse cx="130" cy="98" rx="9" ry="5.5" fill="#ff7a95" opacity=".38"/>
+      </g>
+      <ellipse cx="100" cy="93" rx="6.4" ry="4.6" fill="#4a2516"/>
+      <path d="M100 98v4M92 106q8 8 16 0" fill="none" stroke="#8a5230" stroke-width="2.6"/>
+    </g></g>
+      <g opacity=".95">
+        <path d="M92 96l7.4 15 16.6 2.4-12 11.6 2.8 16.4L92 133.6l-14.8 7.8 2.8-16.4-12-11.6 16.6-2.4z" fill="#ffe14d" stroke="#e0a800" stroke-width="3"/>
+        <path d="M170 150l5 10 11 1.6-8 7.8 1.9 11-9.9-5.2-9.9 5.2 1.9-11-8-7.8 11-1.6z" fill="#fff3a8" stroke="#e0a800" stroke-width="2.4"/>
+      </g>
+    </g>
+  </svg>
